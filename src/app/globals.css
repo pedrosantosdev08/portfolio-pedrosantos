@@ -1,0 +1,39 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  /* Tipografia */
+  --font-cormorant: "Cormorant Garamond", serif;
+  --font-jetbrains: "JetBrains Mono", monospace;
+  --font-hank-grotesk: "Hank Grotestk", sans-serif;
+
+  /* Carvão */
+  --color-carvao-900: #0F0F0E;
+  --color-carvao-800: #171716;
+  --color-carvao-700: #222220;
+
+  /* Estrutura */
+  --color-hairline-dark: #2E2D2A;
+
+  /* Pedra */
+  --color-pedra-400: #9A978F;
+  --color-pedra-500: #6B6862;
+  --color-pedra-600: #5F5B53;
+
+  /* Mármore */
+  --color-marmore-50: #F1ECE3;
+  --color-marmore-100: #E6E0D4;
+  --color-marmore-300: #CFC8BA;
+
+  /* Bronze */
+  --color-bronze-500: #B08D57;
+  --color-bronze-400: #C9A56B;
+  --color-bronze-700: #7A5C2E;
+
+  /* Argila */
+  --color-argila-400: #C4725A;
+  --color-argila-700: #9B3F28;
+
+}
