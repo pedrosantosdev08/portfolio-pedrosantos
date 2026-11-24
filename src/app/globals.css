@@ -1,13 +1,13 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
 
 @theme {
   /* Tipografia */
   --font-cormorant: "Cormorant Garamond", serif;
   --font-jetbrains: "JetBrains Mono", monospace;
-  --font-hank-grotesk: "Hank Grotestk", sans-serif;
+  --font-hanken-grotesk: "Hanken Grotesk", sans-serif;
 
   /* Carvão */
   --color-carvao-900: #0F0F0E;
