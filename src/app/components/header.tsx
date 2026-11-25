@@ -30,26 +30,30 @@ export default function Header() {
 
       <nav>
         <ul className="flex gap-3 text-[12px] font-jetbrains text-white">
-          <li>
-            <span className="text-bronze-400">01</span> Sobre
+          <li className="cursor-pointer">
+            <a href="#sobre"><span className="text-bronze-400 ">01</span> Sobre</a>
           </li>
-          <li>
-            <span className="text-bronze-400">02</span> Projetos
+          <li className="cursor-pointer">
+            <a href="#projetos"><span className="text-bronze-400 ">02</span> Projetos</a>
           </li>
-          <li>
-            <span className="text-bronze-400">03</span> Contato
+          <li className="cursor-pointer">
+            <a href="#contato"><span className="text-bronze-400 ">03</span> Contato</a>
           </li>
         </ul>
       </nav>
 
-      <div className="text-[12px] font-jetbrains flex gap-2 text-white cursor-pointer">
-        <button>PT-BR</button>
-        <span>/</span>
-        <button>EN</button>
+      <div className="text-[12px] font-jetbrains flex gap-4 text-white ">
+        <div className="flex gap-2">
+            <button className="cursor-pointer">PT-BR</button>
+            <span>/</span>
+            <button className="cursor-pointer">EN</button>
+        </div>
 
-        <button>
-          Currículo <FontAwesomeIcon icon={faDownload} />
-        </button>
+        <div>
+            <button className="cursor-pointer">
+              Currículo <FontAwesomeIcon icon={faDownload} />
+            </button>
+        </div>
       </div>
     </header>
   );
