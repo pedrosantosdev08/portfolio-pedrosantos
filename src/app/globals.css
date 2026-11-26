@@ -1,43 +1,51 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
-
 
 html {
    scroll-behavior: smooth;
 }
 
 @theme {
-  /* Tipografia */
-  --font-cormorant: "Cormorant Garamond", serif;
-  --font-jetbrains: "JetBrains Mono", monospace;
-  --font-hanken-grotesk: "Hanken Grotesk", sans-serif;
+  /* Tipografia do Museu da Ágora */
+  --font-cormorant: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-jetbrains: var(--font-jetbrains), "JetBrains Mono", monospace;
+  --font-hanken-grotesk: var(--font-hanken-grotesk), "Hanken Grotesk", system-ui, sans-serif;
 
-  /* Carvão */
+  /* Carvão (Base & Superfícies) */
   --color-carvao-900: #0F0F0E;
   --color-carvao-800: #171716;
   --color-carvao-700: #222220;
 
-  /* Estrutura */
+  /* Estrutura & Frisos */
   --color-hairline-dark: #2E2D2A;
 
-  /* Pedra */
+  /* Pedra (Neutros Secundários) */
   --color-pedra-400: #9A978F;
   --color-pedra-500: #6B6862;
   --color-pedra-600: #5F5B53;
 
-  /* Mármore */
+  /* Mármore (Contraste, Títulos & Salões Claros) */
   --color-marmore-50: #F1ECE3;
   --color-marmore-100: #E6E0D4;
   --color-marmore-300: #CFC8BA;
 
-  /* Bronze */
+  /* Bronze (Acento Singular) */
   --color-bronze-500: #B08D57;
   --color-bronze-400: #C9A56B;
   --color-bronze-700: #7A5C2E;
 
-  /* Argila */
+  /* Argila (Exclusivo para Estados de Erro) */
   --color-argila-400: #C4725A;
   --color-argila-700: #9B3F28;
+}
 
+/* Suporte a Movimento Reduzido (WCAG 2.2 / Acessibilidade) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
